@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "115399285720",
+    "project_id": "ap-dev-space",
+    "storage_bucket": "ap-dev-space.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:115399285720:android:25131923b63074952df0ad",
+        "android_client_info": {
+          "package_name": "com.mspace.myapplication"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB5C5cIV3BeJZq_d_kLjEcZKWDXE6W6IS4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
